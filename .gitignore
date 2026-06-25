@@ -1,0 +1,231 @@
+# AI Security Auditor .gitignore
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Build output
+build/
+out/
+output/
+target/
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Debug log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local history for Git
+.git/
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Frontend specific
+dist/
+build/
+*.map
+
+# Database files
+*.sqlite
+*.db
+*.sqlite3
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Docker
+.dockerignore
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Logs
+logs
+*.log
+*.log.*
+
+# Test and coverage
+coverage/
+*.lcov
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Reports
+reports/
+*.pdf
+*.html
+*.json
+*.csv
+
+# Temporary files
+*.tmp
+*.bak
+*.old
+*~
+*.#*
+#*
+.#*
+%*%
+.%*
+
+# Virtual environments
+venv/
+ENV/
+.venv/
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Linux
+*~
+
+# Editor
+*.swp
+*.swo
+
+# Project specific
+backend/app/__pycache__/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/dist/
+docker/.env
+tests/__pycache__/
+reports/*
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+.Python
+__pycache__/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log
+
+# Frontend build
+dist/
+build/
+*.map
+
+# Database
+*.sqlite
+*.db
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Test coverage
+.coverage
+*.lcov
+coverage/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Misc
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+*.old
+*~
+*.#*
+#*
+.#*
+%*%
+.%*
